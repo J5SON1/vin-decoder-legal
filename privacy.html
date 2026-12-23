@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VIN Decoder &amp; Car Scanner</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #174dc7;
+      --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #60a5fa;
+        --border: rgba(255, 255, 255, 0.1);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    }
+    h1 { font-size: 1.85rem; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: var(--accent); }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(23, 77, 199, 0.12);
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <div class="badge">Zero Data Collection</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>VIN Decoder &amp; Car Scanner</strong> &middot; Effective Date: December 21, 2026</p>
+
+      <p><strong>VIN Decoder &amp; Car Scanner</strong> is designed with privacy first. We do not operate a backend user database, we do not require an account, and we do not collect, sell, or share your personal data.</p>
+
+      <h2>1. Data We Do Not Collect</h2>
+      <ul>
+        <li>No account registration, names, phone numbers, or email addresses.</li>
+        <li>No third-party advertising SDKs, behavioral tracking, or cross-app identifiers (IDFA).</li>
+        <li>No analytics telemetry linked to your identity or device.</li>
+      </ul>
+
+      <h2>2. Camera &amp; VIN Scanning</h2>
+      <p>Camera access is used solely to scan vehicle VIN barcodes and windshield VIN plates. All barcode scanning and optical character recognition (OCR) run <strong>100% on your device</strong> using Apple VisionKit. Camera frames are never uploaded, stored, or transmitted off your iPhone.</p>
+
+      <h2>3. Local Garage &amp; Inspection Data</h2>
+      <p>Your recent scans, saved Garage vehicles, asking prices, inspection checklists, red flags, and personal notes are stored strictly on your device using Apple SwiftData. Deleting the app removes this local data.</p>
+
+      <h2>4. Public Vehicle Data Requests (NHTSA)</h2>
+      <p>When you decode a VIN, the app sends direct HTTPS requests from your device to the official public US National Highway Traffic Safety Administration (NHTSA) endpoints (<code>vpic.nhtsa.dot.gov</code> and <code>api.nhtsa.gov</code>) to retrieve factory specifications, open recall campaigns, 5-star crash ratings, and consumer complaints. These queries are not routed through any developer server and are not linked to your identity.</p>
+
+      <h2>5. In-App Purchases &amp; Subscriptions</h2>
+      <p>Optional Pro subscriptions and Lifetime unlocks are processed securely by Apple via StoreKit 2. We never receive or store your payment card or Apple Account billing details.</p>
+
+      <h2>6. Government Non-Affiliation Disclaimer</h2>
+      <p>VIN Decoder &amp; Car Scanner is an independent application and is <strong>not affiliated with, endorsed by, or sponsored by</strong> NHTSA or the US Department of Transportation.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please visit our <a href="support.html">Support Page</a> or contact the developer via the App Store listing.</p>
+    </div>
+    <footer>&copy; 2026 VIN Decoder &amp; Car Scanner &middot; <a href="support.html">Support &amp; FAQ</a></footer>
+  </main>
+</body>
+</html>
